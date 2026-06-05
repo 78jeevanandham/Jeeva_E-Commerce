@@ -7,7 +7,7 @@ import ProductDetailModal from './components/ProductDetailModal';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Jeeva_E-Commerce">
       <div className="min-h-screen bg-gray-50/50 text-gray-900 antialiased selection:bg-indigo-500 selection:text-white">
         <Navbar />
         {/* Universal item popup overlay handler */}
