@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Minimalist Wireless Mouse",
+    "price": 1200,
+    "category": "Electronics",
+    "image": "/assets/imaages/2.1 amplifier with sub.png",
+    "description": "Ergonomic 2.4GHz wireless mouse with adjustable DPI and silent clicks."
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 3500,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500",
+    "description": "RGB Backlit mechanical keyboard with tactile blue switches."
+  }
+]
