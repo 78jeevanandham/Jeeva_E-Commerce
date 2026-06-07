@@ -18,6 +18,7 @@ const productsData = [
     "image": speackerImg, // Using the imported file reference
     "description": "Experience studio-quality audio depth with the Philips 8-Inch High-Performance Speaker Box. Built with a dual-way acoustic design, it houses a massive 8-inch low-frequency woofer protected by a signature honeycomb grille, dual bass reflex ports, and a dedicated top-mounted dome tweeter. Encased in a premium textured acoustic cabinet, it balances deep, resonant bass with crystal-clear high frequencies."
   }
+  
 ];
 
 export default productsData;

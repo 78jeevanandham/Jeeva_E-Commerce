@@ -12,7 +12,7 @@ export default function ProductDetailModal() {
       <div className="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
         <button 
           onClick={() => setSelectedProduct(null)} 
-          className="absolute right-4 top-4 p-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 transition"
+          className="absolute right-4 top-4 p-2 rounded-full bg-gray-100 hover:bg-red-700 hover:text-white text-gray-700 transition"
         >
           <X size={20} />
         </button>
@@ -33,13 +33,13 @@ export default function ProductDetailModal() {
             <div className="mt-6 flex flex-col gap-2">
               <button 
                 onClick={() => { addToCart(selectedProduct); setSelectedProduct(null); }}
-                className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 shadow-lg"
+                className="w-full bg-indigo-600 hover:bg-green-700  text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 shadow-lg"
               >
                 <ShoppingBag size={18} /> Add to Bag
               </button>
               <button 
                 onClick={() => setSelectedProduct(null)}
-                className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2.5 rounded-xl text-sm transition"
+                className="mt-1 w-full bg-gray-300 hover:bg-gray-600 hover:text-white text-gray-700 font-medium py-2.5 rounded-xl text-sm transition"
               >
                 Continue Browsing
               </button>

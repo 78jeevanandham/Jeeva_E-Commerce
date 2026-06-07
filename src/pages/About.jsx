@@ -34,7 +34,7 @@ export default function About() {
           <h2 className="text-lg font-bold">Ready to check out our collection?</h2>
           <p className="text-indigo-100 text-xs mt-1">Find amazing options matched precisely to your design requirements.</p>
         </div>
-        <Link to="/" className="mt-4 md:mt-0 inline-flex items-center gap-1.5 bg-white text-indigo-600 font-bold px-5 py-2.5 rounded-xl text-sm shadow-md hover:bg-indigo-50 transition">
+        <Link to="/" className="mt-4 md:mt-0 inline-flex items-center gap-1.5 bg-white text-indigo-600 font-bold px-5 py-2.5 rounded-xl text-sm shadow-md hover:bg-green-800 hover:text-white transition">
           Go Shopping <ArrowRight size={16} />
         </Link>
       </div>

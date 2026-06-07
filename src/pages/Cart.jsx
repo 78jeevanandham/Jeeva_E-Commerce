@@ -44,7 +44,7 @@ export default function Cart() {
       <div className="text-center py-20 px-4">
         <h2 className="text-xl md:text-2xl font-black text-gray-800">Your cart selection is empty!</h2>
         <p className="text-gray-400 text-sm mt-1 mb-6">Looks like you haven't added anything to your cart yet.</p>
-        <Link to="/" className="inline-flex items-center mt-2 gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl text-sm transition shadow-md">
+        <Link to="/" className="inline-flex items-center mt-2 gap-2 bg-indigo-600 hover:bg-green-800 text-white font-bold px-6 py-3 rounded-xl text-sm transition shadow-md">
           <ArrowLeft size={16} /> Back to Catalog Home
         </Link>
       </div>
@@ -78,7 +78,7 @@ export default function Cart() {
           ))}
         </div>
         <div className="mt-6 pt-4 border-t flex justify-between items-center">
-          <span className="text-sm font-semibold text-gray-500">Order Subtotal:</span>
+          <span className="text-sm font-semibold text-gray-500">Order Total:</span>
           <span className="text-xl md:text-2xl font-black text-gray-900">₹{subtotal}</span>
         </div>
       </div>
@@ -100,7 +100,7 @@ export default function Cart() {
             <input type="tel" name="phone" required value={customer.phone} onChange={handleInputChange} className="w-full border p-2.5 rounded-xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none transition" placeholder="9876543210" />
           </div>
           <button type="submit" className="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl mt-2 transition shadow-md text-sm tracking-wide">
-            Order on via WhatsApp
+            Order on via WhatsApp 
           </button>
         </form>
       </div>

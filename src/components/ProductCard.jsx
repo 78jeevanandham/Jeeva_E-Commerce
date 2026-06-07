@@ -1,6 +1,7 @@
 import { useContext } from 'react';
 import { CartContext } from '../context/CartContext';
 import { Eye } from 'lucide-react';
+import { ShoppingCart, Store, Info, Home } from 'lucide-react';
 
 export default function ProductCard({ product }) {
   const { addToCart, setSelectedProduct } = useContext(CartContext);
@@ -30,7 +31,7 @@ export default function ProductCard({ product }) {
             onClick={() => addToCart(product)}
             className="bg-indigo-50 hover:bg-indigo-600 text-indigo-600 hover:text-white text-xs font-bold py-2 px-3 rounded-lg transition duration-200"
           >
-            Add
+           <ShoppingCart size={14} className='ml-1' /> Add
           </button>
         </div>
       </div>
